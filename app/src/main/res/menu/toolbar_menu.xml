@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Toolbar menu. Log out is always visible as an icon. Manage users is admin-only (see MainActivity). -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_logout"
+        android:icon="@drawable/ic_logout"
+        android:title="@string/action_logout"
+        app:iconTint="@color/text_on_brand"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/usersFragment"
+        android:icon="@drawable/ic_users"
+        android:title="@string/action_users"
+        app:showAsAction="never" />
+</menu>

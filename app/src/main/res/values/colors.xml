@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Color palette (7-Eleven style). Change colors HERE only, never hard-code them in layouts.
+      Text/surface pairs aim for readable contrast under bright shop lighting.
+    -->
+    <color name="brand_green">#00703C</color>
+    <color name="brand_green_dark">#004F2A</color>
+    <color name="brand_green_light">#E3F2EA</color>
+    <color name="brand_orange">#E68A1C</color>
+    <color name="brand_red">#C62828</color>
+
+    <color name="surface">#FFFFFF</color>
+    <color name="background">#EEF2F0</color>
+    <color name="divider">#D0D7D3</color>
+    <color name="card_stroke">#D8E0DB</color>
+
+    <color name="text_primary">#14201A</color>
+    <color name="text_secondary">#3F4A44</color>
+    <color name="text_on_brand">#FFFFFF</color>
+    <color name="text_disabled">#8A9490</color>
+
+    <color name="stock_ok">#1B7A3D</color>
+    <color name="stock_low">#A85A00</color>
+    <color name="stock_out">#C62828</color>
+    <color name="stock_ok_bg">#E5F5EA</color>
+    <color name="stock_low_bg">#FFF0DB</color>
+    <color name="stock_out_bg">#FDECEC</color>
+</resources>

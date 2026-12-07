@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ALL SCREENS of the main app (after login). Login is a separate Activity.
+
+  Add a bottom-bar screen : add a <fragment> here + an item with the SAME id in menu/bottom_nav_menu.xml.
+  Add a secondary screen  : add a <fragment> here only, then open it with  navController.navigate(R.id.xyz).
+
+  startDestination is Checkout (cashiers). MainActivity moves admins to the Dashboard on first open.
+-->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/checkoutFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.team2.pos.ui.dashboard.DashboardFragment"
+        android:label="@string/nav_dashboard" />
+
+    <fragment
+        android:id="@+id/checkoutFragment"
+        android:name="com.team2.pos.ui.checkout.CheckoutFragment"
+        android:label="@string/nav_checkout" />
+
+    <fragment
+        android:id="@+id/productsFragment"
+        android:name="com.team2.pos.ui.products.ProductsFragment"
+        android:label="@string/nav_products" />
+
+    <fragment
+        android:id="@+id/inventoryFragment"
+        android:name="com.team2.pos.ui.inventory.InventoryFragment"
+        android:label="@string/nav_inventory" />
+
+    <fragment
+        android:id="@+id/reportsFragment"
+        android:name="com.team2.pos.ui.reports.ReportsFragment"
+        android:label="@string/nav_reports" />
+
+    <!-- argument "productId": 0 = add a new product, otherwise edit that product -->
+    <fragment
+        android:id="@+id/productEditFragment"
+        android:name="com.team2.pos.ui.products.ProductEditFragment"
+        android:label="@string/title_product_form" />
+
+    <fragment
+        android:id="@+id/usersFragment"
+        android:name="com.team2.pos.ui.users.UsersFragment"
+        android:label="@string/action_users" />
+</navigation>

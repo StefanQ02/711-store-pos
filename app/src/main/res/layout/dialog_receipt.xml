@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Receipt dialog content (proposal 6.4). Text comes from ui/receipt/ReceiptFormatter. -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="@dimen/space_m">
+
+    <TextView
+        android:id="@+id/tvReceipt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/surface"
+        android:fontFamily="monospace"
+        android:padding="@dimen/space_m"
+        android:textColor="@color/text_primary"
+        android:textIsSelectable="true"
+        android:textSize="14sp" />
+</ScrollView>

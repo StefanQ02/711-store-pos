@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Admin home (proposal 6.6 "Dashboard"): today's sales snapshot, stock alerts, shortcuts.
+  Cashiers never see this screen. Controlled by ui/dashboard/DashboardFragment.java
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/space_m">
+
+        <TextView
+            android:id="@+id/tvGreeting"
+            style="@style/Text.Title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="22sp" />
+
+        <TextView
+            style="@style/Text.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_xs"
+            android:text="@string/dashboard_subtitle" />
+
+        <!-- Today's sales -->
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Widget.Pos.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_m"
+            app:cardBackgroundColor="@color/brand_green"
+            app:strokeWidth="0dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/space_m">
+
+                <TextView
+                    style="@style/Text.Caption"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/dashboard_today_sales"
+                    android:textColor="@color/brand_green_light" />
+
+                <TextView
+                    android:id="@+id/tvTodaySales"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/text_on_brand"
+                    android:textSize="36sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvTodayTxns"
+                    style="@style/Text.Caption"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_xs"
+                    android:textColor="@color/brand_green_light" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Stock alerts -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_s"
+            android:orientation="horizontal">
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardLowStock"
+                style="@style/Widget.Pos.Card"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:clickable="true"
+                android:focusable="true">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/space_m">
+
+                    <TextView
+                        android:id="@+id/tvLowCount"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/stock_low"
+                        android:textSize="28sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        style="@style/Text.Caption"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/low_stock" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardOutStock"
+                style="@style/Widget.Pos.Card"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:clickable="true"
+                android:focusable="true">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/space_m">
+
+                    <TextView
+                        android:id="@+id/tvOutCount"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/stock_out"
+                        android:textSize="28sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        style="@style/Text.Caption"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/out_of_stock" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+
+        <TextView
+            style="@style/Text.Section"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/space_xs"
+            android:layout_marginTop="@dimen/space_l"
+            android:text="@string/dashboard_shortcuts" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnGoCheckout"
+            style="@style/Widget.Pos.Button"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/touch_primary"
+            android:layout_marginTop="@dimen/space_s"
+            android:text="@string/dashboard_open_checkout"
+            app:icon="@drawable/ic_checkout" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnGoProducts"
+            style="@style/Widget.Pos.Button.Outlined"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/touch_large"
+            android:layout_marginTop="@dimen/space_s"
+            android:text="@string/nav_products"
+            app:icon="@drawable/ic_products" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnGoInventory"
+            style="@style/Widget.Pos.Button.Outlined"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/touch_large"
+            android:layout_marginTop="@dimen/space_s"
+            android:text="@string/nav_inventory"
+            app:icon="@drawable/ic_inventory" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnGoReports"
+            style="@style/Widget.Pos.Button.Outlined"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/touch_large"
+            android:layout_marginTop="@dimen/space_s"
+            android:text="@string/nav_reports"
+            app:icon="@drawable/ic_reports" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnGoUsers"
+            style="@style/Widget.Pos.Button.Outlined"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/touch_large"
+            android:layout_marginTop="@dimen/space_s"
+            android:text="@string/action_users"
+            app:icon="@drawable/ic_users" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnLogout"
+            style="@style/Widget.Pos.Button.Outlined"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/touch_large"
+            android:layout_marginTop="@dimen/space_m"
+            android:layout_marginBottom="@dimen/space_l"
+            android:text="@string/action_logout"
+            android:textColor="@color/brand_red"
+            app:icon="@drawable/ic_logout"
+            app:iconTint="@color/brand_red"
+            app:strokeColor="@color/brand_red" />
+    </LinearLayout>
+</ScrollView>

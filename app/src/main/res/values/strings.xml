@@ -1,0 +1,210 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ALL visible text of the app. Edit wording here, never inside layouts or Java.
+  Sections follow the screens. %1$s / %1$d are filled in by the code.
+-->
+<resources>
+    <string name="app_name">7/11 Store POS</string>
+
+    <!-- Symbols -->
+    <string name="peso_sign">₱</string>
+    <string name="minus_sign">−</string>
+    <string name="plus_sign">+</string>
+
+    <!-- Common -->
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="close">Close</string>
+    <string name="no_data">No data for this period</string>
+    <string name="error_required">Required</string>
+    <string name="error_number">Enter a valid number</string>
+    <string name="share_via">Share via</string>
+    <string name="export_failed">Could not create the file</string>
+
+    <!-- Login -->
+    <string name="login_tagline">Sign in to start your shift</string>
+    <string name="login_title">Welcome back</string>
+    <string name="login_username">Username</string>
+    <string name="login_pin">PIN</string>
+    <string name="login_button">Log in</string>
+    <string name="login_demo_label">Demo accounts (test data only)</string>
+    <string name="login_demo_cashier">Cashier</string>
+    <string name="login_demo_admin">Admin</string>
+
+    <!-- Navigation / toolbar -->
+    <string name="nav_dashboard">Home</string>
+    <string name="nav_checkout">Checkout</string>
+    <string name="nav_products">Products</string>
+    <string name="nav_inventory">Inventory</string>
+    <string name="nav_reports">Reports</string>
+    <string name="action_users">Manage users</string>
+    <string name="action_logout">Log out</string>
+    <string name="logout_confirm">End this shift and return to the login screen?</string>
+    <string name="logged_in_as">%1$s · %2$s</string>
+    <string name="title_product_form">Product</string>
+
+    <!-- Admin dashboard -->
+    <string name="dashboard_greeting">Hello, %1$s</string>
+    <string name="dashboard_subtitle">Store overview for today</string>
+    <string name="dashboard_today_sales">Today\'s sales</string>
+    <plurals name="dashboard_txn_count">
+        <item quantity="one">%d transaction</item>
+        <item quantity="other">%d transactions</item>
+    </plurals>
+    <string name="dashboard_shortcuts">Quick actions</string>
+    <string name="dashboard_open_checkout">Open checkout</string>
+
+    <!-- Checkout -->
+    <string name="search_hint">Search name or barcode</string>
+    <string name="scan">Scan</string>
+    <string name="category_all">All</string>
+    <string name="no_products_found">No products found</string>
+    <string name="product_not_found">Product not found</string>
+    <string name="view_order">View order</string>
+    <string name="cart_bar_empty">No items yet · tap a product</string>
+    <string name="checkout_tip">Tip: tap a product to add it, or use Scan for barcodes. Open the order when you are ready to pay.</string>
+    <string name="swipe_to_remove">Swipe a line left or right to remove it</string>
+    <plurals name="items_count">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+    <string name="stock_ok">%d in stock</string>
+    <string name="stock_low">Only %d left</string>
+    <string name="stock_out">Out of stock</string>
+
+    <!-- Order panel -->
+    <string name="current_order">Current order</string>
+    <string name="cart_empty">The order is empty.\nTap a product or scan a barcode to start.</string>
+    <string name="cart_empty_short">The order is empty</string>
+    <string name="hold">Hold</string>
+    <string name="held_orders">Held (%1$d)</string>
+    <string name="held_orders_zero">Held (0)</string>
+    <string name="resume_title">Resume which order?</string>
+    <string name="held_order_row">%1$s  ·  %2$s  ·  %3$s</string>
+    <string name="senior_pwd_discount" formatted="false">Senior / PWD discount (20%)</string>
+    <string name="subtotal">Subtotal</string>
+    <string name="vat" formatted="false">VAT (12%)</string>
+    <string name="discount">Discount</string>
+    <string name="total">Total</string>
+    <string name="clear_cart">Clear order</string>
+    <string name="clear_order_title">Clear this order?</string>
+    <string name="clear_order_message">All items will be removed.</string>
+    <string name="pay">Pay</string>
+    <string name="pay_amount">Pay %1$s</string>
+    <string name="decrease_quantity">Decrease quantity</string>
+    <string name="increase_quantity">Increase quantity</string>
+
+    <!-- Payment + receipt -->
+    <string name="payment_title">Payment</string>
+    <string name="amount_due">Amount due</string>
+    <string name="payment_cash">Cash</string>
+    <string name="payment_ewallet">E-wallet</string>
+    <string name="ewallet_note">E-wallet payments are only recorded here. No real payment is processed.</string>
+    <string name="ewallet_no_change">Exact amount, no change</string>
+    <string name="amount_received">Amount received</string>
+    <string name="quick_exact">Exact</string>
+    <string name="enter_amount">Enter the amount received</string>
+    <string name="change_amount">Change: %1$s</string>
+    <string name="short_by">Short by %1$s</string>
+    <string name="confirm_payment">Confirm payment</string>
+    <string name="receipt_title">Receipt</string>
+    <string name="new_sale">New sale</string>
+    <string name="share_pdf">Share PDF</string>
+
+    <!-- Scanner -->
+    <string name="scanner_hint">Point the camera at the barcode</string>
+    <string name="flashlight">Flashlight</string>
+    <string name="type_barcode">Or type the barcode</string>
+    <string name="use_code">Use</string>
+    <string name="camera_permission_denied">Camera permission denied. Type the barcode below.</string>
+    <string name="camera_error">Could not start the camera</string>
+    <string name="no_flashlight">This device has no flashlight</string>
+
+    <!-- Products -->
+    <string name="search_products_hint">Search products</string>
+    <string name="add_product">Add product</string>
+    <string name="section_details">Details</string>
+    <string name="section_pricing">Pricing</string>
+    <string name="section_stock">Stock</string>
+    <string name="field_product_name">Product name</string>
+    <string name="field_barcode">Barcode</string>
+    <string name="field_category">Category</string>
+    <string name="field_category_name">Category name</string>
+    <string name="new_category">New category</string>
+    <string name="field_price">Selling price</string>
+    <string name="field_cost">Cost</string>
+    <string name="field_stock">Stock on hand</string>
+    <string name="field_low_stock">Low-stock alert at</string>
+    <string name="stock_hint_new">Opening stock. Later changes are made in Inventory.</string>
+    <string name="stock_hint_edit">Stock is changed in Inventory (Restock / Adjust) so every change is recorded.</string>
+    <string name="profit_per_item">Profit per item: %1$s (%2$.0f%%)</string>
+    <string name="save_product">Save product</string>
+    <string name="delete_product">Delete product</string>
+    <string name="delete_product_title">Delete this product?</string>
+    <string name="delete_product_message">%1$s will be removed from the catalog.</string>
+    <string name="product_saved">Product saved</string>
+    <string name="product_deleted">Product deleted</string>
+    <string name="error_pick_category">Choose a category</string>
+    <string name="error_price">Enter a price above 0</string>
+
+    <!-- Inventory -->
+    <string name="out_of_stock">Out of stock</string>
+    <string name="low_stock">Low stock</string>
+    <string name="all_products">All products</string>
+    <string name="needs_attention">Needs attention</string>
+    <string name="inventory_all_good">Everything is well stocked</string>
+    <string name="alert_level">Alert at %1$d or less</string>
+    <string name="restock">Restock</string>
+    <string name="adjust">Adjust</string>
+    <string name="history">History</string>
+    <string name="restock_title">Restock: %1$s</string>
+    <string name="adjust_title">Adjust stock: %1$s</string>
+    <string name="current_stock">Current stock: %1$d</string>
+    <string name="quantity_to_add">Quantity to add</string>
+    <string name="new_stock_count">New stock count</string>
+    <string name="adjust_reason_hint">Reason (damaged, expired, miscount...)</string>
+    <string name="error_qty_positive">Enter at least 1</string>
+    <string name="error_reason_required">A reason is required</string>
+    <string name="stock_updated">Stock updated</string>
+    <string name="history_title">History: %1$s</string>
+    <string name="no_history">No stock changes yet.</string>
+
+    <!-- Reports -->
+    <string name="period_today">Today</string>
+    <string name="period_week">This week</string>
+    <string name="period_month">This month</string>
+    <string name="total_sales">Total sales</string>
+    <string name="transactions">Transactions</string>
+    <string name="average_sale">Average sale</string>
+    <string name="best_sellers">Best-selling products</string>
+    <string name="sales_by_category">Sales by category</string>
+    <string name="sales_by_cashier">Sales per cashier</string>
+    <string name="pcs_sold">%1$d sold</string>
+    <string name="cashier_row">%1$s (%2$d sales)</string>
+    <string name="end_of_day_cash">End-of-day cash check</string>
+    <string name="cash_check_help">Count the cash in the drawer and enter it to compare with what the system expects.</string>
+    <string name="starting_cash">Starting cash in drawer</string>
+    <string name="counted_cash">Cash counted now</string>
+    <string name="expected_cash">Expected cash: %1$s</string>
+    <string name="cash_balanced">Balanced</string>
+    <string name="cash_over">Over by %1$s</string>
+    <string name="cash_short">Short by %1$s</string>
+    <string name="export_report">Export report</string>
+    <string name="export_pdf">PDF</string>
+    <string name="export_csv">CSV (Excel)</string>
+
+    <!-- Users -->
+    <string name="add_user">Add user</string>
+    <string name="edit_user">Edit user</string>
+    <string name="field_full_name">Full name</string>
+    <string name="role_cashier">Cashier</string>
+    <string name="role_admin">Admin</string>
+    <string name="active">Active</string>
+    <string name="user_meta">@%1$s · %2$s</string>
+    <string name="pin_hint_new">At least 4 digits.</string>
+    <string name="pin_hint_edit">Leave empty to keep the current PIN.</string>
+    <string name="error_pin_length">PIN needs at least %1$d digits</string>
+    <string name="user_saved">User saved</string>
+</resources>
+
